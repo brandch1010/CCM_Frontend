@@ -1,0 +1,57 @@
+/* src/index.css */
+@import "tailwindcss";
+
+html
+body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.5s ease-out;
+}
+
+/* Scrollbar personalizado para el sidebar (oscuro y elegante) */
+.sidebar-scroll::-webkit-scrollbar {
+  width: 8px; /* Ancho del scrollbar */
+}
+
+.sidebar-scroll::-webkit-scrollbar-track {
+  background: transparent; /* Fondo transparente */
+}
+
+.sidebar-scroll::-webkit-scrollbar-thumb {
+  background: rgba(251, 146, 60, 0.4); /* Naranja sutil (orange-400/40) */
+  border-radius: 9999px; /* Completamente redondeado */
+  border: 2px solid transparent; /* Espacio para "delgado" */
+  background-clip: content-box;
+}
+
+.sidebar-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(251, 146, 60, 0.7); /* Más visible al hover */
+}
+
+/* Para Firefox */
+.sidebar-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(251, 146, 60, 0.4) transparent;
+}
